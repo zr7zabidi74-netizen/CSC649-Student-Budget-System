@@ -1,0 +1,457 @@
+Q1,Q2,Q3,Q4,Q5,Q7,Q8,Q9,Q10,Q11,Q12,Q13,Q14,Q15,Q16,Q17,Q18,Q19,Q6_parents,Q6_loan,Q6_aid,Q6_job,Q6_savings,Q6_other,budget_income,remaining_rm,daily_rm,projected_rm,fixed_paid_ratio,behaviour
+2,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,2,1,0,2,2,2,1,0,1,2,3,1,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.25,3
+0,Female,Diploma,0,Living with Parents / Family,2,4,2,1,0,1,1,3,0,3,1,1,2,1,1,0,0,0,0,1.0,775.0,31.666666666666668,950.0,0.02,3
+0,Female,Diploma,0,Living with Parents / Family,2,4,1,0,3,3,1,2,0,2,2,2,3,1,1,0,1,0,0,1.0,775.0,31.666666666666668,950.0,0.06,4
+1,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,2,1,2,1,3,2,1,0,1,0,4,1,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.4166666666666667,4
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),2,4,3,3,2,3,2,2,4,1,1,0,2,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.4,8
+3,Female,PhD,0,On-Campus (Dormitory / Residential College),3,4,0,3,1,1,1,4,0,2,0,1,3,0,0,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.02,4
+1,Male,Diploma,2,Living with Parents / Family,3,4,0,2,1,0,1,1,2,2,2,0,2,1,1,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.12,3
+1,Male,Diploma,2,Living with Parents / Family,2,4,2,3,3,0,1,2,0,3,1,2,3,1,0,0,1,1,0,1.0,775.0,31.666666666666668,950.0,0.06,8
+2,Male,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),1,2,2,3,1,3,2,2,0,1,1,2,1,1,0,0,1,0,0,0.8,222.0,25.2,756.0,0.125,6
+1,Female,Diploma,0,On-Campus (Dormitory / Residential College),1,2,0,0,0,2,1,1,0,1,1,1,1,0,0,1,0,0,0,0.8,372.0,15.2,456.0,0.041666666666666664,0
+1,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),4,5,1,1,1,2,2,3,5,3,2,0,3,1,1,0,1,0,0,0.7777777777777778,647.5,73.5,2205.0,0.4,3
+0,Female,Diploma,0,Living with Parents / Family,2,4,0,1,1,1,1,3,0,3,1,2,1,1,1,0,0,1,0,1.0,775.0,31.666666666666668,950.0,0.06,2
+1,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),0,1,1,0,1,1,2,1,2,1,1,1,1,1,0,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.4375,2
+1,Female,Diploma,2,Off-Campus (Rented House / Apartment),3,5,0,3,1,1,2,3,3,3,1,0,3,1,0,0,1,0,0,1.0,647.5,73.5,2205.0,0.17142857142857143,4
+0,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),3,4,1,3,2,0,2,2,5,1,1,0,3,1,0,1,0,0,0,0.7142857142857143,462.5,52.5,1575.0,0.56,6
+1,Female,Bachelor's Degree,2,Living with Parents / Family,1,1,0,1,2,0,1,1,0,1,1,1,0,1,0,0,0,0,0,0.5333333333333333,248.0,10.133333333333333,304.0,0.0625,3
+0,Male,Diploma,0,On-Campus (Dormitory / Residential College),2,3,3,4,2,1,2,3,0,2,2,0,1,1,1,0,0,0,0,0.68,314.5,35.7,1071.0,0.0,9
+1,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),0,1,2,1,3,2,3,2,1,1,1,1,1,0,1,0,0,0,0,1.1428571428571428,48.0,23.466666666666665,704.0,0.1875,6
+1,Male,Diploma,2,On-Campus (Dormitory / Residential College),3,4,1,1,1,2,1,2,0,2,1,2,1,1,0,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.06,3
+1,Female,Diploma,2,Living with Parents / Family,1,1,3,4,2,2,2,1,0,2,1,2,1,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.1875,9
+0,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,2,3,3,2,0,2,2,0,2,2,1,1,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.041666666666666664,8
+1,Female,Diploma,1,Off-Campus (Rented House / Apartment),1,3,2,2,3,2,3,2,3,1,1,1,1,1,0,0,0,0,0,1.1333333333333333,102.0,49.86666666666667,1496.0,0.38235294117647056,7
+1,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),5,5,1,1,1,2,1,5,0,2,3,1,4,1,1,1,1,0,0,0.6363636363636364,1085.0,44.333333333333336,1330.0,0.014285714285714285,3
+0,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),1,1,2,3,3,2,2,1,1,1,1,3,1,1,0,0,0,1,0,0.5333333333333333,148.0,16.8,504.0,0.5,8
+1,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,2,0,0,1,2,2,1,2,1,1,3,1,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.5,1
+2,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,3,3,3,2,2,1,2,0,2,1,0,3,1,0,0,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.0,8
+0,Male,Diploma,2,Living with Parents / Family,1,2,0,0,1,1,1,0,0,2,0,2,2,0,0,0,1,0,0,0.8,372.0,15.2,456.0,0.125,1
+0,Male,Diploma,0,On-Campus (Dormitory / Residential College),0,1,1,4,4,1,2,1,0,1,1,0,2,0,1,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.0,9
+2,Female,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),1,2,1,1,1,2,2,1,3,0,1,2,1,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.625,3
+1,Female,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),1,2,0,1,2,2,2,2,2,1,1,4,0,1,1,0,0,0,0,0.8,222.0,25.2,756.0,0.6666666666666666,3
+0,Male,Diploma,0,Living with Parents / Family,2,3,0,0,1,0,1,2,1,2,0,2,1,0,1,0,1,0,0,0.68,527.0,21.533333333333335,646.0,0.14705882352941177,1
+1,Female,Bachelor's Degree,2,Living with Parents / Family,3,4,1,3,1,1,1,2,0,3,2,3,2,1,1,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.12,5
+0,Male,Diploma,0,On-Campus (Dormitory / Residential College),2,3,0,1,2,3,1,3,0,1,0,2,3,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.08823529411764706,3
+2,Female,Bachelor's Degree,3,Living with Parents / Family,2,3,1,2,1,0,1,2,0,3,0,1,1,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.029411764705882353,4
+0,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,2,0,2,0,3,0,1,0,1,1,0,0,0,1,0,0,1,0,0.8,525.0,5.0,150.0,0.0,2
+2,Male,Other,1,On-Campus (Dormitory / Residential College),5,5,2,4,3,0,1,5,0,2,0,0,4,0,1,0,1,0,0,0.6363636363636364,1085.0,44.333333333333336,1330.0,0.0,9
+1,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,2,1,3,1,2,1,2,0,1,1,1,2,1,0,0,0,1,0,0.8,372.0,15.2,456.0,0.041666666666666664,5
+1,Female,Bachelor's Degree,0,Other,1,2,2,3,4,2,3,2,2,1,1,2,2,1,1,0,0,0,0,0.8,72.0,35.2,1056.0,0.375,9
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),1,1,2,0,3,3,2,1,2,1,1,1,1,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.4375,5
+0,Male,Diploma,0,Off-Campus (Rented House / Apartment),1,2,3,4,2,3,3,2,3,1,0,1,1,1,0,0,0,0,0,0.8,72.0,35.2,1056.0,0.5416666666666666,9
+3,Male,Master's Degree,0,Off-Campus (Rented House / Apartment),5,5,0,0,1,3,2,5,4,3,0,0,1,1,0,0,1,0,0,0.6363636363636364,647.5,73.5,2205.0,0.2857142857142857,1
+1,Female,Bachelor's Degree,0,Living with Parents / Family,0,1,2,1,4,1,1,1,0,1,0,1,1,1,0,0,0,0,0,1.1428571428571428,248.0,10.133333333333333,304.0,0.0625,7
+1,Female,Diploma,1,On-Campus (Dormitory / Residential College),1,2,0,0,1,2,1,2,0,1,0,1,1,1,0,1,0,0,0,0.8,372.0,15.2,456.0,0.041666666666666664,1
+0,Female,Diploma,0,Living with Parents / Family,1,2,1,4,4,1,2,1,0,2,1,2,2,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.125,9
+1,Male,Diploma,2,On-Campus (Dormitory / Residential College),2,4,1,0,1,2,1,2,0,2,2,1,1,1,1,0,0,0,0,1.0,775.0,31.666666666666668,950.0,0.02,2
+2,Female,Master's Degree,0,On-Campus (Dormitory / Residential College),5,5,1,3,2,1,2,5,2,4,3,4,4,1,0,0,1,1,0,0.6363636363636364,647.5,73.5,2205.0,0.22857142857142856,6
+1,Female,Bachelor's Degree,3,Living with Parents / Family,1,3,2,2,3,0,1,2,0,3,0,0,3,1,1,0,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.0,7
+1,Female,Diploma,1,Off-Campus (Rented House / Apartment),2,3,1,3,2,3,2,2,3,1,1,2,2,0,1,0,1,0,0,0.68,314.5,35.7,1071.0,0.4411764705882353,6
+1,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),1,2,0,0,2,2,2,1,3,1,1,1,1,0,1,0,0,0,0,0.8,222.0,25.2,756.0,0.5416666666666666,2
+1,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),3,4,0,1,2,0,2,2,4,1,1,0,2,1,1,0,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.4,3
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),2,4,0,0,1,1,2,2,3,1,1,3,1,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.36,1
+0,Female,Diploma,0,Living with Parents / Family,2,3,0,2,2,0,1,1,2,1,1,2,2,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.2647058823529412,4
+0,Female,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),3,4,0,2,0,3,2,3,3,1,1,1,2,1,1,0,0,0,0,0.7142857142857143,462.5,52.5,1575.0,0.26,2
+3,Male,Master's Degree,0,On-Campus (Dormitory / Residential College),2,4,0,0,1,3,1,3,0,0,2,1,2,0,0,1,0,0,0,1.0,775.0,31.666666666666668,950.0,0.02,1
+1,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),2,3,1,0,3,3,2,2,0,1,1,3,2,1,0,0,1,0,0,0.68,314.5,35.7,1071.0,0.17647058823529413,4
+1,Female,Bachelor's Degree,2,Living with Parents / Family,4,5,2,2,1,2,1,4,0,4,1,1,4,1,1,0,1,0,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.014285714285714285,5
+1,Male,Bachelor's Degree,2,Living with Parents / Family,2,3,0,2,3,1,2,3,0,2,1,2,3,1,0,0,0,1,0,0.68,314.5,35.7,1071.0,0.08823529411764706,5
+1,Male,Diploma,1,Off-Campus (Rented House / Apartment),1,2,1,0,1,3,2,1,2,1,1,2,1,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.375,2
+2,Female,Master's Degree,1,On-Campus (Dormitory / Residential College),4,5,2,3,3,3,2,5,0,4,2,1,0,0,1,0,1,1,0,0.7777777777777778,647.5,73.5,2205.0,0.014285714285714285,8
+2,Male,Master's Degree,1,Off-Campus (Rented House / Apartment),0,1,2,3,3,2,3,1,2,1,1,1,1,0,0,0,1,0,0,1.1428571428571428,48.0,23.466666666666665,704.0,0.4375,8
+1,Female,Diploma,2,Off-Campus (Rented House / Apartment),4,5,3,3,1,1,2,0,2,4,3,1,5,1,0,1,0,0,0,0.7777777777777778,647.5,73.5,2205.0,0.1,7
+2,Male,Bachelor's Degree,3,Living with Parents / Family,3,4,2,3,1,0,2,3,0,2,4,2,4,1,0,1,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.06,6
+1,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,3,2,3,2,1,1,3,0,2,0,0,2,1,0,0,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.0,7
+1,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,2,0,0,2,3,2,2,2,1,1,2,1,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.375,2
+0,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),2,4,1,1,0,2,1,2,2,1,2,2,1,1,1,0,0,0,0,1.0,775.0,31.666666666666668,950.0,0.18,2
+1,Male,Bachelor's Degree,1,Living with Parents / Family,2,4,0,0,1,2,3,2,0,3,2,3,5,1,0,0,1,0,0,1.0,150.0,73.33333333333333,2200.0,0.12,1
+0,Male,Diploma,1,Living with Parents / Family,2,4,2,3,4,1,1,3,0,4,2,0,0,1,0,0,1,1,0,1.0,775.0,31.666666666666668,950.0,0.0,9
+2,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),1,1,1,3,3,3,3,1,3,1,1,0,1,1,0,0,0,0,0,0.5333333333333333,48.0,23.466666666666665,704.0,0.75,7
+1,Male,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),3,4,2,0,4,2,2,3,4,3,0,2,0,1,0,1,0,0,0,0.7142857142857143,462.5,52.5,1575.0,0.46,6
+1,Male,Diploma,2,On-Campus (Dormitory / Residential College),3,4,1,1,0,2,1,3,2,2,2,1,0,1,1,0,0,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.14,2
+0,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),0,1,0,2,3,2,2,1,1,0,1,1,1,1,0,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.1875,5
+1,Female,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),1,3,2,4,2,2,2,1,2,1,1,0,2,1,1,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.17647058823529413,8
+1,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),2,4,3,0,2,2,2,2,0,1,2,4,2,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.2,5
+3,Female,PhD,1,Living with Parents / Family,3,4,0,0,3,0,1,2,0,3,2,2,3,1,1,0,0,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.06,3
+1,Male,Diploma,2,Living with Parents / Family,0,1,1,1,2,1,2,1,1,1,1,2,0,0,0,0,1,0,0,1.1428571428571428,148.0,16.8,504.0,0.3125,4
+1,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),1,2,0,2,1,0,3,1,2,1,1,3,2,0,0,0,1,1,0,0.8,72.0,35.2,1056.0,0.5,3
+2,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),3,5,1,3,1,3,2,5,3,1,0,2,3,1,0,1,0,0,0,1.0,647.5,73.5,2205.0,0.21428571428571427,5
+0,Female,Diploma,0,On-Campus (Dormitory / Residential College),0,1,2,3,4,1,0,1,0,0,1,0,1,0,1,0,0,0,0,1.1428571428571428,350.0,3.3333333333333335,100.0,0.0,9
+2,Male,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),1,2,1,3,1,2,1,2,0,2,1,1,1,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.041666666666666664,5
+1,Male,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),0,1,2,2,2,2,2,1,2,1,0,0,1,1,0,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.375,6
+1,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),2,4,0,0,0,0,1,2,0,0,1,1,2,1,1,0,1,0,0,1.0,775.0,31.666666666666668,950.0,0.02,0
+0,Male,Diploma,0,Off-Campus (Rented House / Apartment),3,4,0,0,2,2,2,2,4,1,0,2,2,1,0,0,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.46,2
+1,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,2,2,1,3,2,2,2,0,0,2,2,2,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.125,6
+0,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),2,3,3,3,4,1,2,2,3,1,1,0,1,1,0,0,0,0,1,0.68,314.5,35.7,1071.0,0.35294117647058826,10
+0,Male,Diploma,0,Off-Campus (Rented House / Apartment),2,3,0,1,0,2,0,1,0,1,1,2,0,1,0,0,1,0,0,0.68,743.75,7.083333333333333,212.5,0.08823529411764706,1
+0,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),1,3,0,0,1,3,0,1,0,0,1,1,1,1,1,0,0,0,0,1.1333333333333333,743.75,7.083333333333333,212.5,0.029411764705882353,1
+1,Male,Diploma,2,On-Campus (Dormitory / Residential College),0,1,2,3,3,2,3,2,0,1,1,3,1,1,0,0,0,0,0,1.1428571428571428,48.0,23.466666666666665,704.0,0.375,8
+1,Female,Bachelor's Degree,1,Living with Parents / Family,2,4,2,4,1,1,1,3,1,3,2,0,1,0,1,0,1,0,0,1.0,775.0,31.666666666666668,950.0,0.04,7
+1,Female,Diploma,0,Living with Parents / Family,2,4,2,3,3,2,1,2,0,2,1,1,3,1,1,0,0,0,0,1.0,775.0,31.666666666666668,950.0,0.02,8
+3,Male,Master's Degree,0,Living with Parents / Family,4,4,2,4,4,2,2,5,2,4,1,0,2,0,0,0,1,0,0,0.5555555555555556,462.5,52.5,1575.0,0.12,10
+0,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),0,1,2,3,3,2,1,0,0,1,0,2,1,1,0,0,0,0,0,1.1428571428571428,248.0,10.133333333333333,304.0,0.1875,8
+0,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),1,3,1,0,0,2,1,1,2,1,1,2,1,1,1,0,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.2647058823529412,1
+2,Male,Master's Degree,0,On-Campus (Dormitory / Residential College),5,5,3,3,3,1,2,5,0,3,3,0,5,0,1,0,1,0,0,0.6363636363636364,647.5,73.5,2205.0,0.0,9
+1,Male,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),0,1,0,1,2,2,2,1,2,1,1,1,1,0,1,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.4375,3
+2,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),4,5,0,0,0,3,2,4,3,3,0,1,4,1,1,1,0,0,0,0.7777777777777778,647.5,73.5,2205.0,0.18571428571428572,0
+0,Male,Diploma,0,On-Campus (Dormitory / Residential College),2,4,0,1,2,0,1,2,2,2,1,0,4,1,1,0,1,0,0,1.0,775.0,31.666666666666668,950.0,0.12,3
+3,Male,Master's Degree,1,Off-Campus (Rented House / Apartment),5,5,1,4,1,2,1,5,0,4,3,1,5,0,0,1,1,0,0,0.6363636363636364,1085.0,44.333333333333336,1330.0,0.014285714285714285,6
+0,Female,Bachelor's Degree,1,Living with Parents / Family,0,1,0,0,2,3,1,0,0,1,1,0,2,1,0,0,0,0,0,1.1428571428571428,248.0,10.133333333333333,304.0,0.0,2
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),2,3,2,1,3,2,2,2,4,1,0,1,2,0,1,0,1,0,0,0.68,314.5,35.7,1071.0,0.6176470588235294,6
+2,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),1,2,2,2,2,3,3,2,3,1,1,0,2,1,0,0,0,0,0,0.8,72.0,35.2,1056.0,0.5,6
+0,Female,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),2,3,0,2,3,2,1,2,0,1,1,2,2,0,1,0,0,1,0,0.68,527.0,21.533333333333335,646.0,0.08823529411764706,5
+0,Female,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),1,3,3,3,1,2,3,2,3,1,1,0,2,1,0,0,0,0,0,1.1333333333333333,102.0,49.86666666666667,1496.0,0.35294117647058826,7
+3,Male,Diploma,0,Living with Parents / Family,0,0,1,2,2,0,2,1,1,1,1,0,1,0,0,0,0,1,0,0.5714285714285714,74.0,8.4,252.0,0.25,5
+3,Male,Bachelor's Degree,2,Living with Parents / Family,2,3,1,1,3,1,1,2,0,3,2,0,2,1,0,0,1,0,0,0.68,527.0,21.533333333333335,646.0,0.0,5
+0,Female,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),1,1,3,3,2,2,2,1,3,1,1,0,1,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.75,8
+0,Female,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),1,2,0,0,1,3,1,0,0,2,0,0,3,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.0,1
+1,Female,Other,0,On-Campus (Dormitory / Residential College),4,5,3,4,2,2,2,5,0,3,3,1,2,0,0,1,1,0,0,0.7777777777777778,647.5,73.5,2205.0,0.014285714285714285,9
+2,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),2,3,1,1,2,3,2,2,2,2,2,0,1,0,0,0,1,1,0,0.68,314.5,35.7,1071.0,0.17647058823529413,4
+0,Male,Diploma,0,On-Campus (Dormitory / Residential College),2,3,1,1,1,3,1,2,0,0,1,2,1,1,0,1,0,0,0,0.68,527.0,21.533333333333335,646.0,0.08823529411764706,3
+0,Female,Diploma,0,On-Campus (Dormitory / Residential College),1,3,3,1,1,3,2,2,0,1,1,1,2,0,1,0,1,0,0,1.1333333333333333,314.5,35.7,1071.0,0.029411764705882353,5
+1,Male,Bachelor's Degree,2,Living with Parents / Family,1,2,3,3,1,1,1,3,0,2,1,0,1,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.0,7
+1,Female,Bachelor's Degree,2,Living with Parents / Family,1,2,0,0,1,2,1,1,0,2,1,1,1,1,1,0,0,0,0,0.8,372.0,15.2,456.0,0.041666666666666664,1
+0,Female,Diploma,0,On-Campus (Dormitory / Residential College),0,1,1,0,1,2,1,1,0,1,1,1,0,1,0,0,0,0,0,1.1428571428571428,248.0,10.133333333333333,304.0,0.0625,2
+1,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),3,5,2,4,4,2,3,4,5,2,1,3,4,1,0,1,0,1,0,1.0,210.0,102.66666666666667,3080.0,0.4857142857142857,10
+0,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),0,0,1,2,1,0,2,1,0,1,1,1,1,0,1,0,0,0,0,0.5714285714285714,74.0,8.4,252.0,0.125,4
+2,Male,Master's Degree,0,Living with Parents / Family,5,5,3,0,2,2,1,3,0,4,3,0,5,1,1,0,1,0,0,0.6363636363636364,1085.0,44.333333333333336,1330.0,0.0,5
+3,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,3,1,1,3,2,2,5,0,0,0,1,0,1,1,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.029411764705882353,5
+1,Female,Bachelor's Degree,0,Living with Parents / Family,2,4,1,1,1,0,2,2,0,0,2,3,2,1,0,0,1,0,0,1.0,462.5,52.5,1575.0,0.12,3
+1,Female,Bachelor's Degree,3,Living with Parents / Family,3,4,1,3,3,0,1,2,0,5,3,0,0,1,1,0,0,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.0,7
+1,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),2,4,3,3,1,3,2,2,3,0,2,0,3,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.24,7
+3,Female,PhD,0,Off-Campus (Rented House / Apartment),2,2,0,0,3,0,2,1,3,1,1,0,2,1,1,0,0,0,0,0.48,222.0,25.2,756.0,0.5,3
+0,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),0,0,0,3,4,3,3,1,1,1,1,1,1,1,0,0,0,0,0,0.5714285714285714,24.0,11.733333333333333,352.0,0.375,7
+1,Female,Diploma,2,Off-Campus (Rented House / Apartment),3,4,0,0,4,1,2,4,2,2,0,0,0,1,1,0,0,0,1,0.7142857142857143,462.5,52.5,1575.0,0.12,4
+2,Male,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),1,1,1,3,4,3,2,3,1,1,1,0,1,0,1,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.125,8
+0,Male,Bachelor's Degree,0,Living with Parents / Family,1,3,0,1,4,2,2,3,0,0,1,1,3,0,1,0,1,0,0,1.1333333333333333,314.5,35.7,1071.0,0.029411764705882353,5
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),1,3,1,2,2,2,3,1,3,1,0,1,1,1,0,0,0,1,0,1.1333333333333333,102.0,49.86666666666667,1496.0,0.38235294117647056,5
+2,Female,Master's Degree,0,On-Campus (Dormitory / Residential College),1,3,0,3,0,2,1,2,0,2,1,2,1,1,0,0,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.08823529411764706,3
+2,Male,Bachelor's Degree,3,Living with Parents / Family,2,3,3,2,2,2,1,2,0,2,1,1,3,1,0,1,0,0,0,0.68,527.0,21.533333333333335,646.0,0.029411764705882353,7
+1,Female,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),1,1,1,1,1,2,2,1,3,1,1,1,1,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.8125,3
+2,Male,Bachelor's Degree,2,Living with Parents / Family,1,2,0,1,0,3,1,1,0,1,0,1,1,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.041666666666666664,1
+1,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),3,4,1,0,2,1,3,4,0,3,1,1,5,1,0,1,0,0,0,0.7142857142857143,150.0,73.33333333333333,2200.0,0.02,3
+3,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),0,0,0,0,1,1,2,1,1,1,1,2,1,1,0,0,0,0,0,0.5714285714285714,74.0,8.4,252.0,0.625,1
+2,Female,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),3,4,2,2,2,2,2,3,2,2,2,1,3,1,1,0,0,0,0,0.7142857142857143,462.5,52.5,1575.0,0.14,6
+0,Female,Diploma,1,Off-Campus (Rented House / Apartment),1,2,0,0,1,2,1,2,0,1,1,1,1,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.041666666666666664,1
+0,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),2,3,3,1,4,2,2,4,0,0,0,0,4,1,0,0,1,0,0,0.68,314.5,35.7,1071.0,0.0,8
+1,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),3,4,1,2,2,2,1,2,0,3,1,0,3,0,0,0,1,1,1,0.7142857142857143,775.0,31.666666666666668,950.0,0.0,5
+0,Male,Diploma,2,Other,2,4,2,2,1,2,2,3,0,1,1,3,2,1,1,0,0,1,0,1.0,462.5,52.5,1575.0,0.12,5
+3,Female,Master's Degree,1,Off-Campus (Rented House / Apartment),0,0,1,3,2,2,2,1,1,1,1,0,1,1,0,0,0,0,0,0.5714285714285714,74.0,8.4,252.0,0.25,6
+1,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,2,1,2,2,2,1,1,2,1,1,0,1,0,0,0,1,0,0,0.8,372.0,15.2,456.0,0.25,5
+2,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),0,1,3,3,2,2,2,1,0,1,0,1,2,0,1,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.0625,8
+1,Female,Bachelor's Degree,0,Living with Parents / Family,1,3,3,2,3,2,2,2,0,3,0,2,0,1,0,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.08823529411764706,8
+2,Female,Bachelor's Degree,3,Living with Parents / Family,1,3,1,1,0,2,1,2,0,2,1,1,1,0,0,0,1,1,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.029411764705882353,2
+3,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),2,4,1,1,2,2,2,4,0,1,1,1,4,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.02,4
+2,Female,Master's Degree,1,Off-Campus (Rented House / Apartment),1,1,2,3,2,3,3,1,3,1,0,1,1,0,1,0,0,0,0,0.5333333333333333,48.0,23.466666666666665,704.0,0.8125,7
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),1,2,0,0,1,2,2,1,3,1,1,1,1,1,0,0,1,0,0,0.8,222.0,25.2,756.0,0.5416666666666666,1
+1,Male,Bachelor's Degree,1,Living with Parents / Family,0,1,0,0,4,2,1,2,0,0,2,1,0,0,1,0,0,0,0,1.1428571428571428,248.0,10.133333333333333,304.0,0.0625,4
+0,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,3,0,3,2,2,2,3,0,2,2,2,1,1,0,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.08823529411764706,5
+1,Female,Diploma,1,On-Campus (Dormitory / Residential College),2,3,2,1,2,2,1,3,2,2,0,0,0,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.17647058823529413,5
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),4,5,0,1,2,2,2,4,4,1,0,2,4,1,1,0,1,0,1,0.7777777777777778,647.5,73.5,2205.0,0.32857142857142857,3
+1,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),1,1,2,1,2,3,2,1,3,1,0,0,1,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.75,5
+0,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),2,4,3,2,3,2,2,3,2,2,1,1,2,1,0,1,0,0,0,1.0,462.5,52.5,1575.0,0.14,8
+1,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),2,2,1,1,3,2,2,1,3,1,0,2,1,0,1,0,0,1,0,0.48,222.0,25.2,756.0,0.625,5
+1,Female,Master's Degree,0,On-Campus (Dormitory / Residential College),1,2,1,2,1,2,1,2,0,1,1,1,1,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.041666666666666664,4
+3,Male,Diploma,1,Living with Parents / Family,3,4,1,1,2,2,1,3,0,3,1,1,3,1,0,1,0,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.02,4
+1,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),4,5,2,3,4,2,2,3,2,3,3,1,4,1,1,1,0,0,0,0.7777777777777778,647.5,73.5,2205.0,0.1,9
+1,Female,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),2,3,1,3,2,1,1,2,0,1,1,1,2,0,0,0,1,0,0,0.68,527.0,21.533333333333335,646.0,0.029411764705882353,6
+1,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),1,1,0,0,1,2,1,1,0,1,1,1,1,1,0,0,0,0,0,0.5333333333333333,248.0,10.133333333333333,304.0,0.0625,1
+0,Male,Diploma,0,On-Campus (Dormitory / Residential College),2,3,1,3,4,2,2,3,0,0,1,0,2,1,0,0,1,0,0,0.68,314.5,35.7,1071.0,0.0,8
+2,Female,Master's Degree,0,On-Campus (Dormitory / Residential College),0,1,3,4,3,1,2,1,0,1,1,1,1,0,0,0,1,0,0,1.1428571428571428,148.0,16.8,504.0,0.0625,10
+1,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),4,5,3,2,2,3,2,5,1,0,0,4,4,1,1,1,0,0,0,0.7777777777777778,647.5,73.5,2205.0,0.17142857142857143,7
+1,Female,Diploma,0,On-Campus (Dormitory / Residential College),2,4,2,3,3,3,3,5,0,1,0,1,5,1,0,1,0,0,0,1.0,150.0,73.33333333333333,2200.0,0.02,8
+2,Female,Bachelor's Degree,3,Living with Parents / Family,1,3,2,0,1,2,2,2,0,1,0,2,3,1,0,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.08823529411764706,3
+1,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),2,3,1,0,3,1,2,2,3,1,1,1,2,1,0,0,0,1,1,0.68,314.5,35.7,1071.0,0.38235294117647056,4
+0,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),0,1,1,0,4,2,3,1,2,1,0,1,1,1,0,0,0,0,0,1.1428571428571428,48.0,23.466666666666665,704.0,0.4375,5
+1,Female,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),2,3,0,2,2,2,1,2,0,1,0,0,2,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.0,4
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),5,5,1,4,2,1,1,5,0,3,4,2,5,1,0,1,1,0,0,0.6363636363636364,1085.0,44.333333333333336,1330.0,0.04285714285714286,7
+0,Male,Diploma,2,Living with Parents / Family,2,4,0,3,1,1,1,2,1,3,0,1,2,1,1,0,0,0,0,1.0,775.0,31.666666666666668,950.0,0.06,4
+2,Male,Master's Degree,0,Living with Parents / Family,0,1,0,1,2,1,1,1,0,1,0,1,1,1,0,0,0,0,0,1.1428571428571428,248.0,10.133333333333333,304.0,0.0625,3
+1,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,3,1,1,3,2,2,4,0,3,0,1,2,1,1,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.029411764705882353,5
+3,Male,Master's Degree,1,On-Campus (Dormitory / Residential College),0,1,2,2,2,3,2,1,0,1,1,3,1,1,0,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.375,6
+1,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),2,4,1,0,1,1,2,2,2,0,3,2,2,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.18,2
+0,Male,Bachelor's Degree,0,Living with Parents / Family,3,4,1,2,4,1,2,3,0,4,2,1,4,1,0,1,0,0,0,0.7142857142857143,462.5,52.5,1575.0,0.02,7
+1,Female,Bachelor's Degree,0,Living with Parents / Family,3,5,3,2,4,2,2,5,0,5,2,1,3,0,1,0,1,0,0,1.0,647.5,73.5,2205.0,0.014285714285714285,9
+2,Male,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),0,0,1,0,1,2,2,1,2,1,1,1,1,1,0,0,0,0,0,0.5714285714285714,74.0,8.4,252.0,0.875,2
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),4,5,2,3,1,0,1,3,0,1,2,0,3,1,1,0,1,0,1,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.0,6
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),2,3,2,3,2,3,2,0,3,3,1,1,2,1,0,0,1,0,0,0.68,314.5,35.7,1071.0,0.38235294117647056,7
+3,Female,Master's Degree,0,Off-Campus (Rented House / Apartment),4,5,2,1,2,3,2,5,3,3,1,1,3,1,0,0,1,0,0,0.7777777777777778,647.5,73.5,2205.0,0.18571428571428572,5
+2,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),2,3,0,2,1,1,1,1,0,1,1,1,1,1,1,0,0,1,0,0.68,527.0,21.533333333333335,646.0,0.029411764705882353,3
+1,Female,Bachelor's Degree,1,Living with Parents / Family,2,3,1,1,1,1,1,2,0,2,2,0,2,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.0,3
+0,Male,Diploma,0,Off-Campus (Rented House / Apartment),2,4,0,1,0,3,2,3,3,0,1,1,2,1,1,0,1,0,1,1.0,462.5,52.5,1575.0,0.26,1
+0,Female,Bachelor's Degree,0,Living with Parents / Family,2,3,0,1,2,1,1,2,0,3,2,0,2,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.0,3
+0,Male,Diploma,1,Living with Parents / Family,2,4,2,3,1,3,1,2,0,2,0,2,3,0,1,0,1,1,0,1.0,775.0,31.666666666666668,950.0,0.06,6
+1,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),2,3,2,2,1,2,1,3,0,2,2,1,1,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.029411764705882353,5
+1,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,1,1,3,1,3,2,2,0,0,1,2,1,0,1,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.1875,5
+0,Female,Diploma,2,Living with Parents / Family,1,3,2,4,2,0,2,2,0,1,2,3,1,1,0,0,1,0,0,1.1333333333333333,314.5,35.7,1071.0,0.17647058823529413,8
+1,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),4,5,0,1,2,0,1,4,0,3,0,0,4,1,0,1,1,0,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.0,3
+1,Male,Bachelor's Degree,3,Living with Parents / Family,0,1,0,1,0,0,1,1,0,1,1,2,1,1,0,0,0,0,0,1.1428571428571428,248.0,10.133333333333333,304.0,0.1875,1
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),1,3,0,2,1,2,1,2,0,0,1,0,1,1,1,0,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.0,3
+0,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,3,2,1,2,3,1,3,0,0,2,0,0,1,0,0,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.0,5
+1,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),1,3,0,1,1,2,2,2,3,1,1,2,1,1,0,0,0,1,0,1.1333333333333333,314.5,35.7,1071.0,0.4411764705882353,2
+1,Female,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),3,4,3,4,2,2,2,5,0,0,0,4,2,1,0,0,1,1,0,0.7142857142857143,462.5,52.5,1575.0,0.2,9
+0,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),2,3,1,0,0,1,3,2,0,5,1,2,1,0,0,0,1,1,1,0.68,102.0,49.86666666666667,1496.0,0.08823529411764706,1
+0,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),2,3,0,1,0,2,0,2,0,0,1,1,1,1,0,0,1,0,0,0.68,743.75,7.083333333333333,212.5,0.029411764705882353,1
+1,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,1,0,0,1,1,1,1,0,1,1,1,1,1,1,0,0,0,0,0.5333333333333333,248.0,10.133333333333333,304.0,0.0625,1
+1,Female,Bachelor's Degree,1,Living with Parents / Family,2,4,2,2,2,1,2,0,0,4,3,1,5,1,0,0,1,1,0,1.0,462.5,52.5,1575.0,0.02,6
+1,Male,Bachelor's Degree,3,Living with Parents / Family,4,5,2,3,2,3,1,5,0,2,0,2,3,1,0,1,0,1,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.04285714285714286,7
+1,Female,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),2,4,1,1,3,0,3,4,4,3,1,1,1,1,0,1,0,0,0,1.0,150.0,73.33333333333333,2200.0,0.42,5
+0,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),2,4,1,2,1,1,1,4,0,0,2,1,3,1,0,0,1,0,0,1.0,775.0,31.666666666666668,950.0,0.02,4
+3,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),0,1,3,3,2,3,3,1,2,1,0,1,1,1,0,0,0,0,0,1.1428571428571428,48.0,23.466666666666665,704.0,0.4375,8
+0,Male,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),1,1,2,3,2,3,3,1,2,1,1,2,1,1,0,0,0,0,0,0.5333333333333333,48.0,23.466666666666665,704.0,0.5625,7
+0,Male,Diploma,1,On-Campus (Dormitory / Residential College),4,5,0,1,3,2,1,5,0,3,1,0,4,1,0,1,0,1,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.0,4
+3,Female,Master's Degree,0,On-Campus (Dormitory / Residential College),3,4,1,2,1,2,1,5,0,0,2,3,1,0,1,0,1,1,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.12,4
+1,Male,Diploma,2,Living with Parents / Family,1,2,1,2,3,0,2,1,0,3,0,1,2,1,1,0,0,0,0,0.8,222.0,25.2,756.0,0.041666666666666664,6
+1,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),1,2,0,1,1,2,2,1,2,1,1,2,1,0,1,0,1,0,0,0.8,222.0,25.2,756.0,0.375,2
+1,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),2,3,0,0,2,2,2,1,0,2,0,1,5,0,1,0,1,0,0,0.68,314.5,35.7,1071.0,0.029411764705882353,2
+3,Female,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),2,4,0,0,4,2,1,4,0,2,1,1,3,1,1,0,1,0,0,1.0,775.0,31.666666666666668,950.0,0.02,4
+3,Female,Diploma,2,Off-Campus (Rented House / Apartment),1,2,2,4,1,2,2,1,3,1,1,0,1,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.5,7
+2,Male,Bachelor's Degree,3,Living with Parents / Family,1,3,1,1,3,2,1,2,0,2,0,1,2,0,0,1,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.029411764705882353,5
+2,Male,Bachelor's Degree,3,Living with Parents / Family,3,4,1,4,0,1,1,1,0,3,2,1,2,1,0,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.02,5
+0,Male,Diploma,0,Living with Parents / Family,2,4,1,0,1,1,1,3,1,3,2,0,2,0,1,0,1,0,0,1.0,775.0,31.666666666666668,950.0,0.04,2
+1,Male,Diploma,0,On-Campus (Dormitory / Residential College),4,5,2,3,4,2,2,5,0,3,3,2,5,1,0,1,0,0,0,0.7777777777777778,647.5,73.5,2205.0,0.04285714285714286,9
+0,Female,Diploma,2,Off-Campus (Rented House / Apartment),0,1,1,0,1,1,2,1,2,1,0,1,1,1,0,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.4375,2
+1,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),2,3,2,0,1,1,2,2,1,1,1,3,1,1,0,0,1,0,0,0.68,314.5,35.7,1071.0,0.23529411764705882,3
+0,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),3,4,1,1,2,2,2,2,0,3,3,3,3,1,0,0,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.12,4
+1,Female,Bachelor's Degree,0,Living with Parents / Family,1,3,1,1,2,0,2,2,0,2,1,0,3,1,0,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.0,4
+1,Male,Diploma,0,On-Campus (Dormitory / Residential College),1,1,2,2,1,0,2,1,1,1,1,2,1,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.3125,5
+2,Female,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),3,4,0,4,0,2,1,5,1,0,2,0,1,1,0,1,0,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.04,4
+0,Male,Bachelor's Degree,1,Living with Parents / Family,3,4,0,0,2,2,1,3,1,3,1,2,0,1,0,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.1,2
+3,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),3,4,1,0,3,2,2,2,4,2,1,2,3,1,0,1,0,1,0,0.7142857142857143,462.5,52.5,1575.0,0.46,4
+3,Female,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),2,3,0,3,1,2,2,2,2,0,0,3,2,1,0,0,1,0,0,0.68,314.5,35.7,1071.0,0.35294117647058826,4
+3,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),4,5,1,0,1,2,1,5,0,3,0,0,0,1,0,1,0,1,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.0,2
+1,Female,Bachelor's Degree,0,Living with Parents / Family,3,4,1,2,1,2,2,2,0,5,2,0,2,1,0,0,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.0,4
+0,Female,Diploma,1,Living with Parents / Family,2,4,0,1,0,0,1,2,0,2,1,1,3,0,1,0,1,0,1,1.0,775.0,31.666666666666668,950.0,0.02,1
+0,Male,Diploma,0,On-Campus (Dormitory / Residential College),1,3,2,3,1,2,2,2,2,2,1,0,3,0,0,0,1,0,0,1.1333333333333333,314.5,35.7,1071.0,0.17647058823529413,6
+1,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),2,4,2,3,1,2,2,3,0,3,0,3,3,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.12,6
+2,Female,Master's Degree,0,On-Campus (Dormitory / Residential College),4,5,0,4,0,1,1,5,0,4,0,1,2,1,1,0,1,0,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.014285714285714285,4
+0,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,1,1,4,2,2,2,2,1,0,1,1,1,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.1875,7
+0,Male,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),1,2,0,3,1,3,2,1,2,1,1,1,1,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.2916666666666667,4
+2,Male,Bachelor's Degree,3,Living with Parents / Family,3,4,0,1,1,0,1,3,0,2,2,0,2,1,1,0,0,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.0,2
+3,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),2,4,1,0,1,2,0,2,0,2,0,1,2,1,0,0,1,0,0,1.0,1093.75,10.416666666666666,312.5,0.02,2
+3,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),2,4,3,1,3,0,2,2,3,2,1,1,1,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.26,7
+1,Male,Bachelor's Degree,1,Living with Parents / Family,1,2,2,2,3,0,1,2,0,1,2,1,2,1,1,0,0,0,0,0.8,372.0,15.2,456.0,0.041666666666666664,7
+0,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),1,2,0,1,2,2,1,2,0,1,1,1,2,0,0,0,1,0,0,0.8,372.0,15.2,456.0,0.041666666666666664,3
+1,Male,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),1,1,0,0,1,3,0,1,0,1,1,0,1,0,1,0,0,0,0,0.5333333333333333,350.0,3.3333333333333335,100.0,0.0,1
+1,Male,Bachelor's Degree,3,Living with Parents / Family,2,3,2,4,3,3,2,3,2,2,2,1,2,1,1,0,0,0,0,0.68,314.5,35.7,1071.0,0.20588235294117646,9
+2,Female,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),0,1,1,4,2,3,3,1,2,1,0,2,1,0,0,0,1,0,0,1.1428571428571428,48.0,23.466666666666665,704.0,0.5625,7
+0,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),2,4,0,3,2,2,1,3,0,1,1,2,2,1,1,0,0,0,0,1.0,775.0,31.666666666666668,950.0,0.06,5
+2,Male,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),3,4,3,4,1,3,2,2,4,1,0,1,2,0,1,0,1,1,0,0.7142857142857143,462.5,52.5,1575.0,0.42,8
+1,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),2,3,2,2,3,2,3,2,3,1,1,3,2,1,1,0,0,0,0,0.68,102.0,49.86666666666667,1496.0,0.5294117647058824,7
+2,Male,Diploma,0,Other,3,5,1,1,4,2,1,5,0,2,1,1,4,1,1,0,0,0,0,1.0,1085.0,44.333333333333336,1330.0,0.014285714285714285,6
+2,Male,Master's Degree,1,Off-Campus (Rented House / Apartment),0,0,0,1,3,2,2,1,2,1,1,0,1,0,1,0,0,0,0,0.5714285714285714,74.0,8.4,252.0,0.75,4
+1,Male,Diploma,2,On-Campus (Dormitory / Residential College),1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,0,0,0,0,0.5333333333333333,248.0,10.133333333333333,304.0,0.0625,3
+1,Female,Diploma,2,Other,0,1,1,2,1,3,3,1,2,1,0,2,0,1,0,0,0,0,0,1.1428571428571428,48.0,23.466666666666665,704.0,0.5625,4
+1,Female,Diploma,2,Off-Campus (Rented House / Apartment),2,4,1,0,2,3,2,2,3,2,1,2,3,1,1,1,0,0,0,1.0,462.5,52.5,1575.0,0.3,3
+1,Male,Diploma,1,Off-Campus (Rented House / Apartment),1,1,1,1,3,2,1,1,0,1,0,0,1,1,0,0,0,0,0,0.5333333333333333,248.0,10.133333333333333,304.0,0.0,5
+0,Female,Diploma,2,On-Campus (Dormitory / Residential College),5,5,3,2,3,3,2,5,0,2,4,1,5,0,1,1,1,1,0,0.6363636363636364,647.5,73.5,2205.0,0.014285714285714285,8
+1,Male,Bachelor's Degree,1,Living with Parents / Family,1,1,1,2,3,0,2,1,0,2,0,1,3,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.0625,6
+1,Female,Diploma,2,Other,4,5,0,0,0,2,1,4,3,3,0,1,0,1,1,0,1,0,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.18571428571428572,0
+2,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),0,0,2,3,3,2,3,1,2,1,1,1,1,1,0,0,0,0,0,0.5714285714285714,24.0,11.733333333333333,352.0,0.875,8
+0,Female,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),1,2,2,2,2,2,2,2,3,1,0,1,1,0,1,0,0,0,0,0.8,222.0,25.2,756.0,0.5416666666666666,6
+1,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,3,2,0,2,2,2,4,0,3,0,2,1,1,1,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.08823529411764706,4
+1,Male,Diploma,1,Off-Campus (Rented House / Apartment),2,4,1,1,2,1,2,3,3,2,0,1,1,1,0,1,0,0,0,1.0,462.5,52.5,1575.0,0.26,4
+1,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,3,1,2,1,2,1,1,0,1,0,2,0,1,0,0,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.08823529411764706,4
+1,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),3,4,1,3,2,3,2,4,4,2,0,1,3,0,1,1,0,0,0,0.7142857142857143,462.5,52.5,1575.0,0.42,6
+0,Male,Diploma,2,Off-Campus (Rented House / Apartment),3,4,2,4,3,2,2,5,3,2,1,1,2,1,1,0,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.26,9
+1,Female,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),0,0,1,0,2,2,1,1,0,1,0,2,1,0,0,0,1,0,0,0.5714285714285714,124.0,5.066666666666666,152.0,0.375,3
+2,Male,Bachelor's Degree,3,Living with Parents / Family,1,2,1,0,3,1,1,2,0,2,2,0,1,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.0,4
+1,Male,Bachelor's Degree,1,Living with Parents / Family,2,4,0,0,0,3,1,2,0,2,1,0,2,1,1,0,0,1,0,1.0,775.0,31.666666666666668,950.0,0.0,0
+2,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),5,5,0,0,0,3,2,5,3,2,3,1,2,1,1,1,1,0,0,0.6363636363636364,647.5,73.5,2205.0,0.18571428571428572,0
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),0,1,0,0,2,3,1,1,0,1,1,1,1,0,0,0,0,1,0,1.1428571428571428,248.0,10.133333333333333,304.0,0.0625,2
+2,Male,Bachelor's Degree,3,Living with Parents / Family,0,1,3,3,1,1,2,1,0,1,1,2,1,1,0,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.1875,7
+0,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),3,4,1,1,2,1,2,3,3,2,1,5,0,1,1,0,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.52,4
+1,Female,Bachelor's Degree,2,Living with Parents / Family,1,1,1,3,3,3,2,2,0,1,2,1,3,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.0625,7
+0,Female,Diploma,0,On-Campus (Dormitory / Residential College),1,2,2,3,2,2,1,1,0,1,1,0,2,1,1,0,0,0,0,0.8,372.0,15.2,456.0,0.0,7
+1,Female,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),3,4,0,1,1,2,2,2,4,2,1,2,2,1,1,0,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.46,2
+1,Female,Bachelor's Degree,2,Living with Parents / Family,1,2,1,3,0,3,1,2,0,3,1,0,1,1,1,0,0,0,0,0.8,372.0,15.2,456.0,0.0,4
+0,Male,Diploma,0,On-Campus (Dormitory / Residential College),2,3,2,2,0,2,1,3,0,2,1,2,1,0,1,0,1,0,1,0.68,527.0,21.533333333333335,646.0,0.08823529411764706,4
+2,Female,Other,1,On-Campus (Dormitory / Residential College),3,4,1,2,2,2,2,3,0,0,2,3,4,0,0,1,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.12,5
+1,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),2,4,1,0,3,1,2,1,4,2,2,1,3,1,1,0,0,1,0,1.0,462.5,52.5,1575.0,0.42,4
+2,Female,PhD,1,Off-Campus (Rented House / Apartment),1,2,2,1,1,3,3,2,3,1,0,1,1,1,0,0,0,0,0,0.8,72.0,35.2,1056.0,0.5416666666666666,4
+0,Male,Diploma,0,On-Campus (Dormitory / Residential College),3,5,0,2,4,2,2,5,0,0,3,1,4,1,1,0,1,0,0,1.0,647.5,73.5,2205.0,0.014285714285714285,6
+0,Female,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),2,3,1,3,2,3,0,2,0,2,1,0,0,1,1,0,0,0,0,0.68,743.75,7.083333333333333,212.5,0.0,6
+3,Female,Master's Degree,1,Living with Parents / Family,3,5,0,3,2,2,1,4,0,1,2,1,4,0,0,0,1,0,0,1.0,1085.0,44.333333333333336,1330.0,0.014285714285714285,5
+1,Female,Bachelor's Degree,0,Living with Parents / Family,1,3,3,1,0,3,2,3,0,3,1,1,2,1,0,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.029411764705882353,4
+1,Male,Diploma,1,Off-Campus (Rented House / Apartment),1,3,0,1,1,3,2,2,3,0,0,1,1,1,0,0,1,0,0,1.1333333333333333,314.5,35.7,1071.0,0.38235294117647056,2
+1,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,2,0,0,1,2,2,1,0,0,1,4,1,0,1,0,0,0,0,0.8,222.0,25.2,756.0,0.4166666666666667,1
+1,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),2,3,0,1,1,2,3,1,3,1,1,3,1,1,0,0,1,0,0,0.68,102.0,49.86666666666667,1496.0,0.5294117647058824,2
+1,Male,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),2,3,0,0,3,0,2,2,3,1,0,2,3,1,0,0,1,0,0,0.68,314.5,35.7,1071.0,0.4411764705882353,3
+0,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),1,3,2,4,3,3,1,3,0,1,1,1,1,1,0,0,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.029411764705882353,9
+2,Male,Master's Degree,2,Off-Campus (Rented House / Apartment),5,5,2,2,3,2,3,5,5,3,3,1,3,0,0,1,1,0,0,0.6363636363636364,210.0,102.66666666666667,3080.0,0.4142857142857143,7
+0,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,2,3,3,1,3,2,3,0,2,1,1,2,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.041666666666666664,7
+1,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),3,4,2,2,4,0,2,5,2,3,3,1,2,0,0,1,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.14,8
+1,Female,Diploma,2,Living with Parents / Family,1,3,0,2,2,2,2,2,0,4,1,1,1,1,0,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.029411764705882353,4
+3,Male,PhD,3,Other,4,5,3,2,0,2,1,3,0,3,1,1,2,1,1,0,1,0,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.014285714285714285,5
+1,Female,Diploma,1,Off-Campus (Rented House / Apartment),3,4,1,1,4,2,3,4,4,1,1,2,1,1,0,1,0,0,0,0.7142857142857143,150.0,73.33333333333333,2200.0,0.46,6
+0,Female,Diploma,0,On-Campus (Dormitory / Residential College),0,1,1,1,3,0,2,2,0,1,0,2,2,1,0,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.1875,5
+1,Female,Bachelor's Degree,0,Living with Parents / Family,0,0,2,3,2,2,1,1,0,1,0,0,1,1,0,0,0,0,0,0.5714285714285714,124.0,5.066666666666666,152.0,0.0,7
+1,Male,Bachelor's Degree,3,Living with Parents / Family,1,3,2,2,3,1,2,2,2,1,1,1,3,0,1,0,0,1,0,1.1333333333333333,314.5,35.7,1071.0,0.20588235294117646,7
+1,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,3,1,1,0,3,1,2,2,1,1,0,2,1,0,0,0,1,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.17647058823529413,2
+1,Female,Bachelor's Degree,3,Living with Parents / Family,2,3,0,0,3,2,1,1,0,2,1,0,2,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.0,3
+3,Female,PhD,1,Living with Parents / Family,1,3,0,0,2,2,1,2,0,2,0,1,3,0,0,0,1,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.029411764705882353,2
+2,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,2,0,1,1,2,2,2,1,2,1,1,1,1,1,0,0,0,0,0.8,222.0,25.2,756.0,0.125,2
+1,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),2,4,2,0,2,2,1,4,0,0,0,0,3,1,0,0,1,0,0,1.0,775.0,31.666666666666668,950.0,0.0,4
+1,Male,Bachelor's Degree,0,Living with Parents / Family,4,5,1,1,3,2,1,3,0,2,2,2,5,1,1,0,1,0,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.04285714285714286,5
+1,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),0,0,0,0,2,3,2,1,0,0,1,1,1,0,1,0,0,0,0,0.5714285714285714,74.0,8.4,252.0,0.125,2
+1,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),0,1,1,4,1,1,2,1,2,1,1,1,1,1,0,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.4375,6
+1,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),1,3,1,0,3,2,1,2,2,1,0,0,2,1,1,0,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.17647058823529413,4
+1,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),1,3,2,1,2,2,2,3,0,1,1,1,2,1,1,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.029411764705882353,5
+2,Male,Master's Degree,0,On-Campus (Dormitory / Residential College),5,5,1,1,2,3,2,5,2,0,0,2,3,0,1,0,1,1,0,0.6363636363636364,647.5,73.5,2205.0,0.12857142857142856,4
+0,Female,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),2,4,0,2,1,1,1,3,1,0,3,0,1,1,1,0,0,0,0,1.0,775.0,31.666666666666668,950.0,0.04,3
+1,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,2,0,0,1,0,1,1,0,0,1,2,2,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.125,1
+0,Female,Diploma,0,On-Campus (Dormitory / Residential College),1,2,2,0,2,1,2,2,0,1,0,2,2,0,1,0,0,0,0,0.8,222.0,25.2,756.0,0.125,4
+1,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),3,4,1,2,4,1,3,3,3,4,3,1,4,1,0,1,0,0,0,0.7142857142857143,150.0,73.33333333333333,2200.0,0.26,7
+3,Female,Master's Degree,1,Living with Parents / Family,2,4,1,0,1,1,1,2,0,2,0,0,2,1,1,0,0,0,0,1.0,775.0,31.666666666666668,950.0,0.0,2
+1,Female,Diploma,0,On-Campus (Dormitory / Residential College),3,5,3,4,1,2,2,5,0,3,3,2,3,1,1,0,1,0,0,1.0,647.5,73.5,2205.0,0.04285714285714286,8
+2,Male,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),0,0,2,2,3,2,2,1,1,1,1,0,1,0,0,0,1,0,0,0.5714285714285714,74.0,8.4,252.0,0.25,7
+1,Female,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),2,4,1,2,1,2,1,2,0,2,1,1,1,1,1,0,0,0,0,1.0,775.0,31.666666666666668,950.0,0.02,4
+1,Female,Other,2,On-Campus (Dormitory / Residential College),2,3,1,4,2,1,2,2,0,2,1,1,3,0,0,0,1,0,0,0.68,314.5,35.7,1071.0,0.029411764705882353,7
+1,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,3,1,0,2,1,1,2,0,1,1,0,2,1,0,0,1,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.0,3
+1,Female,Bachelor's Degree,0,Living with Parents / Family,1,1,1,3,1,3,2,2,0,2,1,2,0,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.1875,5
+1,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),2,4,1,1,1,1,1,2,0,1,2,1,3,1,0,0,1,0,0,1.0,775.0,31.666666666666668,950.0,0.02,3
+3,Male,Master's Degree,0,On-Campus (Dormitory / Residential College),4,5,3,3,2,2,1,4,0,2,3,0,4,1,0,1,0,1,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.0,8
+3,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),3,5,3,2,3,2,1,4,0,3,0,2,2,1,0,0,1,1,0,1.0,1085.0,44.333333333333336,1330.0,0.04285714285714286,8
+2,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,1,0,0,0,2,1,2,0,1,1,2,1,1,0,0,0,0,0,0.5333333333333333,248.0,10.133333333333333,304.0,0.1875,0
+1,Male,Diploma,1,Off-Campus (Rented House / Apartment),3,5,1,0,2,0,2,3,3,2,2,1,5,1,0,0,1,0,0,1.0,647.5,73.5,2205.0,0.18571428571428572,3
+1,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),3,4,2,0,1,2,1,0,0,3,2,1,5,1,0,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.02,3
+1,Male,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),3,5,3,3,2,2,1,4,0,2,1,3,4,1,1,0,1,0,0,1.0,1085.0,44.333333333333336,1330.0,0.08571428571428572,8
+1,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),2,4,3,1,1,3,2,4,0,3,1,1,3,0,0,1,1,1,0,1.0,462.5,52.5,1575.0,0.02,5
+0,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),4,5,1,0,1,3,1,4,0,0,2,3,3,1,0,1,0,0,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.08571428571428572,2
+1,Male,Other,1,Off-Campus (Rented House / Apartment),4,5,1,1,1,1,2,5,3,3,2,2,3,0,0,0,1,0,0,0.7777777777777778,647.5,73.5,2205.0,0.21428571428571427,3
+1,Female,Diploma,0,Off-Campus (Rented House / Apartment),3,4,1,1,2,2,2,3,3,2,1,2,2,0,1,0,1,1,0,0.7142857142857143,462.5,52.5,1575.0,0.3,4
+1,Female,Diploma,1,Off-Campus (Rented House / Apartment),1,2,1,3,1,2,2,1,2,1,1,2,2,1,1,0,0,0,0,0.8,222.0,25.2,756.0,0.375,5
+1,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),3,4,1,1,1,3,1,5,0,0,1,0,3,0,1,0,1,1,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.0,3
+1,Male,Diploma,2,Off-Campus (Rented House / Apartment),3,4,1,0,3,2,2,4,0,3,1,1,3,1,0,0,0,1,1,0.7142857142857143,462.5,52.5,1575.0,0.02,4
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),0,0,2,3,3,3,3,1,2,1,1,1,1,1,0,0,0,0,0,0.5714285714285714,24.0,11.733333333333333,352.0,0.875,8
+1,Female,Diploma,1,Living with Parents / Family,2,4,2,3,1,2,1,4,0,0,0,2,3,1,1,0,0,0,0,1.0,775.0,31.666666666666668,950.0,0.06,6
+3,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),2,4,0,1,0,3,1,4,0,2,0,1,2,1,1,0,0,0,0,1.0,775.0,31.666666666666668,950.0,0.02,1
+0,Female,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),3,5,2,3,2,2,1,4,0,1,1,2,3,1,1,0,1,0,0,1.0,1085.0,44.333333333333336,1330.0,0.04285714285714286,7
+0,Male,Diploma,2,Off-Campus (Rented House / Apartment),2,4,2,1,1,1,2,1,4,1,1,1,2,0,1,0,1,0,0,1.0,462.5,52.5,1575.0,0.42,4
+2,Male,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),1,2,0,0,4,3,2,1,2,1,1,1,2,0,1,0,0,0,0,0.8,222.0,25.2,756.0,0.2916666666666667,4
+1,Male,Bachelor's Degree,3,Living with Parents / Family,2,3,0,0,0,1,1,2,1,3,1,0,0,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.058823529411764705,0
+3,Female,Master's Degree,1,Off-Campus (Rented House / Apartment),3,4,1,3,3,2,1,3,0,3,1,0,2,1,1,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.0,7
+1,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),2,4,2,0,2,2,1,2,0,1,1,3,2,0,0,1,1,0,0,1.0,775.0,31.666666666666668,950.0,0.12,4
+0,Female,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),1,2,2,3,4,1,1,1,0,1,1,1,2,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.041666666666666664,9
+0,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),2,3,1,0,3,3,1,3,0,0,2,1,2,0,0,1,0,0,0,0.68,527.0,21.533333333333335,646.0,0.029411764705882353,4
+1,Male,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),2,4,3,3,4,1,1,3,0,3,0,1,2,1,1,0,0,0,0,1.0,775.0,31.666666666666668,950.0,0.02,10
+1,Female,Diploma,2,On-Campus (Dormitory / Residential College),4,5,1,1,2,3,1,5,2,2,0,0,3,1,0,1,0,0,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.08571428571428572,4
+3,Female,Bachelor's Degree,3,Living with Parents / Family,3,4,2,3,2,1,1,0,0,5,3,1,3,1,0,1,0,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.02,7
+2,Female,Diploma,2,Off-Campus (Rented House / Apartment),1,2,1,1,2,2,1,1,0,1,0,2,1,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.125,4
+1,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,1,2,0,0,1,2,0,0,2,0,1,3,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.0625,2
+1,Female,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),3,5,0,0,2,2,1,4,0,2,2,1,2,1,0,1,0,0,0,1.0,1085.0,44.333333333333336,1330.0,0.014285714285714285,2
+0,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),0,1,2,1,4,2,3,1,2,1,0,1,1,1,0,0,0,0,0,1.1428571428571428,48.0,23.466666666666665,704.0,0.4375,7
+1,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),2,3,3,4,3,1,2,2,0,2,2,1,4,1,1,0,0,0,0,0.68,314.5,35.7,1071.0,0.029411764705882353,10
+3,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),1,3,2,1,0,2,1,3,1,0,1,0,1,1,0,0,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.058823529411764705,3
+1,Female,Bachelor's Degree,1,Living with Parents / Family,2,4,1,3,3,1,3,2,0,3,5,2,3,1,1,0,0,0,0,1.0,150.0,73.33333333333333,2200.0,0.06,7
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),1,3,2,0,2,3,2,2,2,1,1,1,2,1,0,0,0,0,1,1.1333333333333333,314.5,35.7,1071.0,0.20588235294117646,4
+1,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),4,5,1,2,1,2,2,5,2,0,2,3,2,1,1,0,1,0,0,0.7777777777777778,647.5,73.5,2205.0,0.17142857142857143,4
+1,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),1,2,1,1,4,2,2,1,2,1,0,3,2,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.5,6
+2,Male,Bachelor's Degree,3,Living with Parents / Family,2,3,0,1,2,0,1,2,0,1,0,3,3,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.17647058823529413,3
+0,Male,Bachelor's Degree,0,Living with Parents / Family,2,4,1,3,0,0,1,2,0,2,1,2,1,0,0,1,0,0,0,1.0,775.0,31.666666666666668,950.0,0.06,4
+0,Female,Diploma,1,Off-Campus (Rented House / Apartment),1,2,3,3,4,2,3,2,2,1,1,1,2,1,0,0,0,0,0,0.8,72.0,35.2,1056.0,0.2916666666666667,10
+0,Female,Bachelor's Degree,0,Living with Parents / Family,4,5,2,0,1,2,2,3,3,4,2,1,2,1,1,0,0,1,1,0.7777777777777778,647.5,73.5,2205.0,0.18571428571428572,3
+0,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),3,4,1,1,3,2,2,5,0,3,0,2,3,1,0,1,0,0,0,0.7142857142857143,462.5,52.5,1575.0,0.06,5
+1,Female,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),1,2,0,1,0,2,1,2,1,0,1,1,1,0,1,0,0,0,0,0.8,372.0,15.2,456.0,0.125,1
+3,Male,Master's Degree,0,On-Campus (Dormitory / Residential College),3,5,1,3,2,2,2,5,2,0,1,1,5,0,1,0,1,0,0,1.0,647.5,73.5,2205.0,0.1,6
+2,Male,Master's Degree,0,Living with Parents / Family,4,5,2,1,0,1,1,3,0,4,2,2,3,0,1,1,0,1,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.04285714285714286,3
+0,Female,Diploma,1,Living with Parents / Family,1,2,2,0,2,1,2,2,0,3,1,1,1,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.041666666666666664,4
+2,Male,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),1,2,1,1,2,3,2,1,2,1,0,1,0,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.2916666666666667,4
+0,Male,Bachelor's Degree,0,Living with Parents / Family,2,4,2,3,1,1,1,2,0,2,1,0,3,1,0,0,1,0,0,1.0,775.0,31.666666666666668,950.0,0.0,6
+0,Male,Bachelor's Degree,0,Living with Parents / Family,1,3,2,3,1,1,1,1,0,3,2,0,1,1,0,0,0,1,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.0,6
+1,Male,Diploma,0,On-Campus (Dormitory / Residential College),2,4,2,3,3,2,2,4,0,2,2,1,2,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.02,8
+1,Male,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),2,4,1,0,2,3,2,3,2,1,1,2,1,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.18,3
+2,Male,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),1,3,2,2,3,2,1,2,0,0,1,0,3,1,0,1,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.0,7
+2,Female,Bachelor's Degree,2,Living with Parents / Family,3,4,3,3,3,1,2,4,0,4,0,2,3,1,1,0,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.06,9
+1,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),0,1,3,4,4,3,3,1,2,1,0,2,1,1,0,0,0,0,0,1.1428571428571428,48.0,23.466666666666665,704.0,0.5625,11
+0,Female,Diploma,1,Living with Parents / Family,0,1,2,0,1,2,2,1,2,1,1,0,0,0,0,0,0,0,1,1.1428571428571428,148.0,16.8,504.0,0.375,3
+1,Female,Bachelor's Degree,0,Living with Parents / Family,1,2,0,2,1,1,2,1,0,1,1,3,1,0,0,0,1,0,0,0.8,222.0,25.2,756.0,0.25,3
+1,Male,Bachelor's Degree,0,Other,3,5,0,1,2,2,2,5,0,3,0,2,4,1,0,1,0,1,0,1.0,647.5,73.5,2205.0,0.04285714285714286,3
+3,Female,Master's Degree,1,Off-Campus (Rented House / Apartment),2,4,2,3,4,0,2,3,2,3,1,1,3,1,0,0,1,0,0,1.0,462.5,52.5,1575.0,0.14,9
+1,Male,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),0,1,3,4,1,3,3,1,2,1,1,1,1,1,0,0,0,0,0,1.1428571428571428,48.0,23.466666666666665,704.0,0.4375,8
+1,Female,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),2,3,3,3,2,2,2,4,0,2,0,0,3,0,0,1,0,0,1,0.68,314.5,35.7,1071.0,0.0,8
+3,Female,Bachelor's Degree,1,Living with Parents / Family,2,4,3,4,3,2,3,4,1,4,3,2,3,1,0,0,1,0,0,1.0,150.0,73.33333333333333,2200.0,0.1,10
+1,Female,Bachelor's Degree,1,Living with Parents / Family,2,3,0,0,2,1,1,2,0,3,2,1,0,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.029411764705882353,2
+0,Female,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),1,3,2,2,1,2,2,2,3,2,1,2,1,1,0,0,1,0,0,1.1333333333333333,314.5,35.7,1071.0,0.4411764705882353,5
+2,Female,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),5,5,0,0,0,3,1,3,0,1,5,1,3,1,0,1,1,0,0,0.6363636363636364,1085.0,44.333333333333336,1330.0,0.014285714285714285,0
+0,Female,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),2,4,2,3,2,2,2,5,0,2,2,1,0,1,0,1,0,0,0,1.0,462.5,52.5,1575.0,0.02,7
+2,Female,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),1,2,0,0,0,3,2,2,0,1,0,1,1,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.041666666666666664,0
+2,Female,Other,2,Off-Campus (Rented House / Apartment),5,5,2,0,3,2,2,5,5,0,2,0,5,1,1,0,1,1,0,0.6363636363636364,647.5,73.5,2205.0,0.4,5
+3,Male,Diploma,0,On-Campus (Dormitory / Residential College),1,1,2,2,3,2,2,2,1,1,1,0,1,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.125,7
+1,Female,Bachelor's Degree,2,Living with Parents / Family,1,2,1,3,1,1,2,1,3,0,1,1,1,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.5416666666666666,5
+1,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),1,2,1,3,0,3,2,2,2,1,1,0,1,1,0,0,1,0,0,0.8,222.0,25.2,756.0,0.25,4
+1,Male,Bachelor's Degree,1,Living with Parents / Family,3,4,2,0,2,3,2,0,3,3,2,3,3,1,0,0,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.36,4
+1,Female,Diploma,1,On-Campus (Dormitory / Residential College),1,2,1,1,1,2,1,2,0,1,1,0,1,1,1,0,0,0,0,0.8,372.0,15.2,456.0,0.0,3
+0,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),2,4,1,0,1,2,2,3,3,2,1,0,1,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.24,2
+1,Female,Diploma,2,Other,3,5,1,1,3,1,2,4,2,2,3,4,1,1,0,0,0,0,1,1.0,647.5,73.5,2205.0,0.22857142857142856,5
+0,Male,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),4,5,0,3,2,1,3,3,3,2,1,0,5,0,0,1,0,0,1,0.7777777777777778,210.0,102.66666666666667,3080.0,0.17142857142857143,5
+1,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),1,3,0,1,0,3,1,2,2,1,1,0,1,0,0,0,1,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.17647058823529413,1
+2,Female,Master's Degree,1,Off-Campus (Rented House / Apartment),1,1,0,4,1,3,3,1,2,1,0,1,1,0,1,0,0,0,0,0.5333333333333333,48.0,23.466666666666665,704.0,0.4375,5
+1,Male,Bachelor's Degree,1,Living with Parents / Family,1,2,1,1,1,0,1,1,0,2,1,1,1,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.041666666666666664,3
+0,Female,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),0,0,3,3,2,2,2,1,2,1,1,0,0,0,0,0,0,1,0,0.5714285714285714,74.0,8.4,252.0,0.75,8
+1,Female,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),4,5,2,1,0,2,2,5,2,3,4,0,3,1,1,0,1,0,0,0.7777777777777778,647.5,73.5,2205.0,0.08571428571428572,3
+1,Male,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),3,4,1,4,2,2,2,3,4,1,0,2,3,1,0,1,0,0,0,0.7142857142857143,462.5,52.5,1575.0,0.46,7
+1,Female,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),5,5,1,1,2,2,2,5,3,3,3,1,3,1,0,1,1,0,1,0.6363636363636364,647.5,73.5,2205.0,0.18571428571428572,4
+1,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),0,1,1,0,1,2,1,1,0,1,1,2,1,1,0,0,0,0,0,1.1428571428571428,248.0,10.133333333333333,304.0,0.1875,2
+3,Female,Master's Degree,1,On-Campus (Dormitory / Residential College),4,5,1,1,2,2,1,4,0,3,2,2,3,0,1,0,1,0,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.04285714285714286,4
+1,Female,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),0,1,2,2,0,0,1,1,0,1,1,0,1,0,1,0,0,0,0,1.1428571428571428,248.0,10.133333333333333,304.0,0.0,4
+0,Female,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),1,3,1,0,2,1,2,0,0,2,0,1,5,1,0,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.029411764705882353,3
+2,Female,Bachelor's Degree,3,Living with Parents / Family,3,5,1,2,2,0,1,2,1,2,3,1,3,1,0,1,0,0,0,1.0,1085.0,44.333333333333336,1330.0,0.04285714285714286,5
+1,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),1,2,2,3,0,2,2,1,3,0,1,0,1,1,0,0,1,0,0,0.8,222.0,25.2,756.0,0.5,5
+1,Female,Diploma,2,On-Campus (Dormitory / Residential College),3,4,2,3,3,2,1,3,0,2,1,0,3,1,0,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.0,8
+1,Female,Bachelor's Degree,1,Living with Parents / Family,2,4,1,0,2,3,1,3,0,2,1,0,3,1,0,0,0,1,0,1.0,775.0,31.666666666666668,950.0,0.0,3
+1,Female,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),3,5,1,3,0,2,1,4,0,3,2,2,1,0,1,1,1,1,0,1.0,1085.0,44.333333333333336,1330.0,0.04285714285714286,4
+3,Male,Master's Degree,0,On-Campus (Dormitory / Residential College),0,1,1,1,1,3,2,2,0,0,1,0,1,1,0,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.0,3
+1,Female,Bachelor's Degree,3,Off-Campus (Rented House / Apartment),3,4,2,3,2,3,2,5,3,2,0,2,2,1,0,1,0,0,0,0.7142857142857143,462.5,52.5,1575.0,0.3,7
+3,Male,Master's Degree,1,On-Campus (Dormitory / Residential College),3,4,3,3,2,1,2,4,0,3,2,2,3,1,0,1,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.06,8
+1,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),3,4,2,3,1,2,1,4,0,2,1,0,3,1,1,0,0,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.0,6
+1,Female,Diploma,2,Off-Campus (Rented House / Apartment),0,0,1,1,0,1,0,1,0,1,1,0,1,1,0,0,0,0,0,0.5714285714285714,175.0,1.6666666666666667,50.0,0.0,2
+1,Female,Diploma,2,On-Campus (Dormitory / Residential College),3,4,1,0,0,2,1,3,0,0,3,4,3,1,1,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.2,1
+0,Female,Bachelor's Degree,0,Living with Parents / Family,1,2,0,2,3,1,1,1,0,1,1,0,3,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.0,5
+0,Female,Bachelor's Degree,0,Living with Parents / Family,3,5,3,3,3,2,1,3,0,3,1,0,4,1,1,0,1,0,0,1.0,1085.0,44.333333333333336,1330.0,0.0,9
+0,Male,Bachelor's Degree,0,Living with Parents / Family,2,3,1,2,3,0,2,2,0,3,1,1,3,1,1,0,0,0,0,0.68,314.5,35.7,1071.0,0.029411764705882353,6
+1,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),2,3,2,3,1,2,2,0,2,0,0,1,4,0,1,0,1,0,0,0.68,314.5,35.7,1071.0,0.20588235294117646,6
+1,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),0,0,0,3,2,2,0,1,0,0,1,0,1,0,0,0,1,0,0,0.5714285714285714,175.0,1.6666666666666667,50.0,0.0,5
+1,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),0,0,2,3,1,1,1,1,0,1,0,1,1,1,0,0,0,0,0,0.5714285714285714,124.0,5.066666666666666,152.0,0.125,6
+1,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),1,2,1,2,2,1,2,2,1,2,0,1,2,1,0,0,0,0,0,0.8,222.0,25.2,756.0,0.125,5
+0,Male,Bachelor's Degree,0,Living with Parents / Family,0,0,1,3,2,2,2,0,0,1,0,3,1,1,0,0,0,0,0,0.5714285714285714,74.0,8.4,252.0,0.75,6
+1,Male,Bachelor's Degree,2,Living with Parents / Family,3,4,2,3,3,2,2,0,0,3,3,2,5,1,1,0,0,1,0,0.7142857142857143,462.5,52.5,1575.0,0.06,8
+1,Female,Diploma,1,Off-Campus (Rented House / Apartment),0,1,3,2,4,2,3,1,2,1,1,1,1,1,0,0,0,0,0,1.1428571428571428,48.0,23.466666666666665,704.0,0.4375,9
+2,Male,Bachelor's Degree,3,Living with Parents / Family,2,4,0,3,3,2,2,3,0,1,2,1,3,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.02,6
+2,Male,Master's Degree,0,On-Campus (Dormitory / Residential College),0,0,3,3,3,2,3,1,1,1,1,1,1,1,0,0,0,0,0,0.5714285714285714,24.0,11.733333333333333,352.0,0.375,9
+1,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),1,2,2,4,1,3,3,2,3,1,0,1,0,1,0,0,0,0,0,0.8,72.0,35.2,1056.0,0.5416666666666666,7
+1,Male,Bachelor's Degree,2,Living with Parents / Family,1,3,1,1,2,1,1,2,0,1,0,1,3,1,0,0,0,0,0,1.1333333333333333,527.0,21.533333333333335,646.0,0.029411764705882353,4
+1,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),3,4,0,0,4,1,1,3,0,1,1,3,2,1,1,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.12,4
+1,Male,Bachelor's Degree,1,Living with Parents / Family,1,3,2,2,4,1,2,4,0,3,0,0,0,1,0,0,1,0,0,1.1333333333333333,314.5,35.7,1071.0,0.0,8
+1,Male,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),2,4,2,3,3,3,2,3,3,3,1,0,2,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.24,8
+0,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),3,4,0,3,2,3,1,4,2,0,1,1,3,1,1,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.14,5
+1,Female,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),1,1,2,1,3,2,1,1,0,1,0,1,1,1,0,0,0,1,0,0.5333333333333333,248.0,10.133333333333333,304.0,0.0625,6
+0,Female,Bachelor's Degree,0,Living with Parents / Family,1,2,3,3,2,1,2,1,2,1,1,1,2,1,1,0,0,0,0,0.8,222.0,25.2,756.0,0.2916666666666667,8
+1,Female,Bachelor's Degree,3,Living with Parents / Family,1,3,1,1,1,0,2,2,0,2,2,1,1,1,0,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.029411764705882353,3
+2,Male,Bachelor's Degree,3,Living with Parents / Family,3,4,1,1,2,2,1,4,0,3,3,2,2,1,1,0,1,0,0,0.7142857142857143,775.0,31.666666666666668,950.0,0.06,4
+1,Male,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),3,4,2,4,1,3,2,5,0,2,3,1,2,1,1,0,1,0,0,0.7142857142857143,462.5,52.5,1575.0,0.02,7
+2,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),3,4,2,1,1,2,2,3,1,3,1,3,3,1,0,0,1,1,0,0.7142857142857143,462.5,52.5,1575.0,0.16,4
+1,Male,Bachelor's Degree,0,Living with Parents / Family,2,4,3,2,2,2,2,4,1,3,3,1,3,1,1,0,0,1,0,1.0,462.5,52.5,1575.0,0.06,7
+1,Female,Diploma,0,Off-Campus (Rented House / Apartment),5,5,1,0,2,2,2,4,5,1,2,2,2,1,1,0,1,1,0,0.6363636363636364,647.5,73.5,2205.0,0.44285714285714284,3
+2,Female,Bachelor's Degree,3,On-Campus (Dormitory / Residential College),2,3,0,1,1,2,1,2,0,2,1,2,2,0,1,0,1,1,0,0.68,527.0,21.533333333333335,646.0,0.08823529411764706,2
+0,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),1,1,2,2,3,2,2,1,0,1,1,1,3,1,0,0,0,0,0,0.5333333333333333,148.0,16.8,504.0,0.0625,7
+3,Male,Diploma,1,Living with Parents / Family,1,3,2,2,2,1,2,0,1,2,2,0,4,0,0,0,1,0,0,1.1333333333333333,314.5,35.7,1071.0,0.058823529411764705,6
+1,Female,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),0,1,1,1,3,1,2,1,2,1,1,1,1,1,0,0,0,0,0,1.1428571428571428,148.0,16.8,504.0,0.4375,5
+1,Female,Bachelor's Degree,2,Off-Campus (Rented House / Apartment),1,3,1,1,2,3,2,2,2,2,1,1,2,1,0,0,0,0,0,1.1333333333333333,314.5,35.7,1071.0,0.20588235294117646,4
+2,Female,Diploma,2,Living with Parents / Family,2,4,2,0,3,2,2,5,0,0,3,0,2,0,0,1,0,0,0,1.0,462.5,52.5,1575.0,0.0,5
+2,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),2,4,3,4,4,3,2,4,1,2,1,2,3,1,1,0,0,0,0,1.0,462.5,52.5,1575.0,0.1,11
+0,Male,Diploma,0,On-Campus (Dormitory / Residential College),2,4,3,1,1,2,2,4,0,3,2,1,1,1,1,0,1,0,0,1.0,462.5,52.5,1575.0,0.02,5
+1,Male,Bachelor's Degree,1,On-Campus (Dormitory / Residential College),2,3,3,4,3,1,2,2,0,2,1,2,2,1,1,0,0,0,0,0.68,314.5,35.7,1071.0,0.08823529411764706,10
+0,Female,Diploma,0,On-Campus (Dormitory / Residential College),3,5,1,1,0,2,1,4,1,1,1,4,3,1,1,0,1,0,0,1.0,1085.0,44.333333333333336,1330.0,0.17142857142857143,2
+1,Male,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),2,3,1,1,1,3,1,2,0,2,1,4,2,1,1,0,0,0,0,0.68,527.0,21.533333333333335,646.0,0.29411764705882354,3
+1,Male,Bachelor's Degree,1,Off-Campus (Rented House / Apartment),4,5,3,3,0,2,2,5,3,3,1,0,2,1,1,0,1,0,0,0.7777777777777778,647.5,73.5,2205.0,0.17142857142857143,6
+0,Female,Diploma,1,Living with Parents / Family,4,5,0,0,1,3,1,4,0,2,0,0,3,1,1,0,1,1,0,0.7777777777777778,1085.0,44.333333333333336,1330.0,0.0,1
+3,Male,Bachelor's Degree,3,Living with Parents / Family,2,4,1,1,2,3,1,3,0,2,0,0,5,1,1,0,1,0,0,1.0,775.0,31.666666666666668,950.0,0.0,4
+2,Male,Bachelor's Degree,3,Living with Parents / Family,0,1,0,1,1,0,1,1,0,1,1,1,1,0,1,0,0,0,0,1.1428571428571428,248.0,10.133333333333333,304.0,0.0625,2
+1,Female,Bachelor's Degree,0,Off-Campus (Rented House / Apartment),1,2,0,1,1,2,2,1,3,1,1,0,0,1,1,0,0,0,0,0.8,222.0,25.2,756.0,0.5,2
+1,Male,Diploma,1,On-Campus (Dormitory / Residential College),3,4,0,0,0,1,1,3,0,2,2,1,2,1,1,0,0,0,1,0.7142857142857143,775.0,31.666666666666668,950.0,0.02,0
+2,Male,Master's Degree,0,Living with Parents / Family,0,0,0,0,1,1,1,1,0,1,1,0,1,0,0,0,1,0,0,0.5714285714285714,124.0,5.066666666666666,152.0,0.0,1
+1,Male,Master's Degree,0,On-Campus (Dormitory / Residential College),0,0,0,0,0,2,2,1,0,1,1,1,0,0,0,0,0,1,0,0.5714285714285714,74.0,8.4,252.0,0.125,0
+2,Male,Master's Degree,1,On-Campus (Dormitory / Residential College),2,4,0,1,2,3,1,2,2,2,1,2,1,0,1,1,0,0,0,1.0,775.0,31.666666666666668,950.0,0.18,3
+1,Male,Bachelor's Degree,0,On-Campus (Dormitory / Residential College),0,1,0,0,1,2,1,1,0,0,1,1,1,0,1,0,0,0,0,1.1428571428571428,248.0,10.133333333333333,304.0,0.0625,1
+2,Female,Bachelor's Degree,2,On-Campus (Dormitory / Residential College),1,2,0,0,3,3,1,2,1,1,1,0,1,1,0,0,0,0,0,0.8,372.0,15.2,456.0,0.08333333333333333,3
